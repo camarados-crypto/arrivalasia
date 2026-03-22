@@ -1,0 +1,1891 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arrival Asia — Your First 48 Hours in Asia, Sorted</title>
+  <meta name="description" content="Just landed in Asia? Find the best SIM card, airport transport, hotels for every budget, and local travel hacks for Bangkok, Bali, Kuala Lumpur, Ho Chi Minh City, Singapore & Tokyo." />
+  <meta name="keywords" content="Bangkok airport to city, best SIM card Asia, Grab vs taxi Asia, how to get from airport Bangkok, first time Asia travel" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Arrival Asia — Your First 48 Hours in Asia, Sorted" />
+  <meta property="og:description" content="SIM cards, airport transport, hotels & travel hacks for Bangkok, Bali, KL, HCMC, Singapore & Tokyo." />
+  <meta property="og:type" content="website" />
+
+  <style>
+    /* ============================
+       RESET & BASE
+    ============================ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --gold: #D4AF37;
+      --gold-light: #f0d060;
+      --gold-dim: #a8892a;
+      --bg: #0a0a12;
+      --bg2: #111120;
+      --bg3: #181828;
+      --card: #16162a;
+      --card-hover: #1e1e35;
+      --border: rgba(212,175,55,0.18);
+      --text: #e8e8f0;
+      --text-dim: #9090aa;
+      --white: #ffffff;
+      --radius: 12px;
+      --shadow: 0 8px 40px rgba(0,0,0,0.6);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Georgia', 'Times New Roman', serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    /* ============================
+       TYPOGRAPHY
+    ============================ */
+    h1, h2, h3, h4 {
+      font-family: 'Georgia', serif;
+      color: var(--white);
+      line-height: 1.25;
+    }
+
+    p { color: var(--text-dim); margin-bottom: 1rem; }
+
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { color: var(--gold-light); }
+
+    .gold { color: var(--gold); }
+    .lead { font-size: 1.15rem; color: var(--text); }
+
+    /* ============================
+       NAVIGATION
+    ============================ */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      background: rgba(10,10,18,0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 0 2rem;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-logo {
+      font-size: 1.3rem;
+      font-weight: bold;
+      color: var(--white);
+      letter-spacing: 1px;
+    }
+
+    .nav-logo span { color: var(--gold); }
+
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-dim);
+      font-size: 0.9rem;
+      font-family: Arial, sans-serif;
+      letter-spacing: 0.5px;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--gold); }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 4px;
+    }
+
+    .hamburger span {
+      width: 24px;
+      height: 2px;
+      background: var(--text);
+      display: block;
+      transition: 0.3s;
+    }
+
+    /* ============================
+       HERO
+    ============================ */
+    #home {
+      min-height: 100vh;
+      background:
+        radial-gradient(ellipse at 20% 50%, rgba(212,175,55,0.08) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 20%, rgba(80,60,180,0.12) 0%, transparent 60%),
+        linear-gradient(180deg, #0a0a12 0%, #0d0d1e 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 8rem 2rem 4rem;
+    }
+
+    .hero-label {
+      font-family: Arial, sans-serif;
+      font-size: 0.75rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1.5rem;
+      border: 1px solid var(--border);
+      padding: 0.4rem 1.2rem;
+      border-radius: 999px;
+    }
+
+    .hero-title {
+      font-size: clamp(2.5rem, 6vw, 5rem);
+      font-weight: normal;
+      margin-bottom: 1rem;
+      color: var(--white);
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--gold);
+    }
+
+    .hero-sub {
+      font-size: clamp(1rem, 2vw, 1.25rem);
+      color: var(--text-dim);
+      max-width: 600px;
+      margin: 0 auto 2.5rem;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    .hero-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--gold);
+      color: #0a0a12;
+      font-family: Arial, sans-serif;
+      font-size: 0.95rem;
+      font-weight: bold;
+      padding: 0.85rem 2rem;
+      border-radius: 999px;
+      letter-spacing: 0.5px;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .hero-cta:hover {
+      background: var(--gold-light);
+      color: #0a0a12;
+      transform: translateY(-2px);
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 3rem;
+      margin-top: 4rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .hero-stat {
+      text-align: center;
+    }
+
+    .hero-stat .num {
+      display: block;
+      font-size: 2rem;
+      color: var(--gold);
+      font-weight: bold;
+    }
+
+    .hero-stat .label {
+      font-size: 0.8rem;
+      font-family: Arial, sans-serif;
+      color: var(--text-dim);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    /* ============================
+       CITY PICKER SECTION
+    ============================ */
+    #cities {
+      padding: 5rem 2rem;
+      background: var(--bg2);
+    }
+
+    .section-label {
+      font-family: Arial, sans-serif;
+      font-size: 0.7rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.75rem;
+    }
+
+    .section-title {
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      margin-bottom: 1rem;
+    }
+
+    .section-sub {
+      color: var(--text-dim);
+      font-family: Arial, sans-serif;
+      margin-bottom: 3rem;
+      max-width: 550px;
+    }
+
+    .city-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.5rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .city-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+    }
+
+    .city-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--gold-dim);
+      box-shadow: 0 16px 48px rgba(212,175,55,0.12);
+    }
+
+    .city-thumb {
+      height: 180px;
+      display: flex;
+      align-items: flex-end;
+      padding: 1.25rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .city-thumb::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: inherit;
+      transition: transform 0.4s ease;
+    }
+
+    .city-card:hover .city-thumb::before {
+      transform: scale(1.05);
+    }
+
+    .city-thumb::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, transparent 50%);
+    }
+
+    /* City gradients */
+    .city-bangkok .city-thumb { background: linear-gradient(135deg, #1a0a2e 0%, #2d1a5e 40%, #c0392b 100%); }
+    .city-bali    .city-thumb { background: linear-gradient(135deg, #0d2818 0%, #1e5631 40%, #e67e22 100%); }
+    .city-kl      .city-thumb { background: linear-gradient(135deg, #1a1a0d 0%, #2d4a1e 40%, #27ae60 100%); }
+    .city-hcmc    .city-thumb { background: linear-gradient(135deg, #2d1a0d 0%, #7d3c0d 40%, #e74c3c 100%); }
+    .city-sg      .city-thumb { background: linear-gradient(135deg, #0d1a2d 0%, #1a3a5c 40%, #2980b9 100%); }
+    .city-tokyo   .city-thumb { background: linear-gradient(135deg, #1a0d1a 0%, #4a1a4a 40%, #e91e8c 100%); }
+
+    .city-thumb-text {
+      position: relative;
+      z-index: 1;
+    }
+
+    .city-emoji { font-size: 2rem; display: block; margin-bottom: 0.25rem; }
+
+    .city-name-thumb {
+      font-size: 1.3rem;
+      color: var(--white);
+      font-weight: bold;
+    }
+
+    .city-country {
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.7);
+      font-family: Arial, sans-serif;
+      letter-spacing: 1px;
+    }
+
+    .city-card-body {
+      padding: 1.25rem;
+    }
+
+    .city-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .tag {
+      font-family: Arial, sans-serif;
+      font-size: 0.7rem;
+      letter-spacing: 0.5px;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--text-dim);
+    }
+
+    .city-card-cta {
+      width: 100%;
+      background: transparent;
+      border: 1px solid var(--gold-dim);
+      color: var(--gold);
+      padding: 0.65rem;
+      border-radius: 8px;
+      font-family: Arial, sans-serif;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .city-card-cta:hover {
+      background: var(--gold);
+      color: #0a0a12;
+    }
+
+    /* ============================
+       CITY DETAIL PAGE
+    ============================ */
+    #city-detail {
+      display: none;
+      min-height: 100vh;
+      padding-top: 64px;
+    }
+
+    .city-hero {
+      height: 320px;
+      display: flex;
+      align-items: flex-end;
+      padding: 2.5rem;
+      position: relative;
+    }
+
+    .city-hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(10,10,18,1) 0%, rgba(10,10,18,0.4) 60%, transparent 100%);
+    }
+
+    .city-hero-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .city-hero h1 { font-size: clamp(2rem, 5vw, 3.5rem); }
+    .city-hero p { font-family: Arial, sans-serif; margin: 0; color: var(--text); }
+
+    .city-detail-nav {
+      background: var(--bg2);
+      border-bottom: 1px solid var(--border);
+      padding: 0 2rem;
+      display: flex;
+      gap: 0;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .city-detail-nav::-webkit-scrollbar { display: none; }
+
+    .tab-btn {
+      padding: 1rem 1.5rem;
+      font-family: Arial, sans-serif;
+      font-size: 0.85rem;
+      color: var(--text-dim);
+      background: none;
+      border: none;
+      border-bottom: 2px solid transparent;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 0.2s, border-color 0.2s;
+    }
+
+    .tab-btn.active {
+      color: var(--gold);
+      border-bottom-color: var(--gold);
+    }
+
+    .tab-btn:hover { color: var(--text); }
+
+    .city-content {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 3rem 2rem;
+    }
+
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    /* ============================
+       CARDS & COMPONENTS
+    ============================ */
+    .info-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .info-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      background: rgba(212,175,55,0.12);
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    .sim-option {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem;
+      background: var(--bg3);
+      border-radius: 8px;
+      margin-bottom: 0.75rem;
+      border: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .sim-option:last-child { margin-bottom: 0; }
+
+    .sim-name { font-weight: bold; color: var(--white); font-size: 1rem; }
+    .sim-desc { font-size: 0.85rem; color: var(--text-dim); font-family: Arial, sans-serif; }
+    .sim-price {
+      font-size: 1.1rem;
+      font-weight: bold;
+      color: var(--gold);
+      white-space: nowrap;
+      font-family: Arial, sans-serif;
+    }
+
+    .best-badge {
+      font-family: Arial, sans-serif;
+      font-size: 0.65rem;
+      background: var(--gold);
+      color: #0a0a12;
+      padding: 0.2rem 0.5rem;
+      border-radius: 999px;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+      vertical-align: middle;
+      margin-left: 0.5rem;
+    }
+
+    /* Transport */
+    .transport-option {
+      display: grid;
+      grid-template-columns: 3rem 1fr auto;
+      gap: 1rem;
+      align-items: center;
+      padding: 1rem;
+      background: var(--bg3);
+      border-radius: 8px;
+      margin-bottom: 0.75rem;
+      border: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .transport-icon {
+      font-size: 1.5rem;
+      text-align: center;
+    }
+
+    .transport-name { font-weight: bold; color: var(--white); }
+    .transport-desc { font-size: 0.85rem; color: var(--text-dim); font-family: Arial, sans-serif; }
+    .transport-time { font-family: Arial, sans-serif; font-size: 0.85rem; color: var(--text-dim); text-align: right; }
+    .transport-price { font-weight: bold; color: var(--gold); font-family: Arial, sans-serif; }
+
+    /* Hotels */
+    .hotel-tier {
+      margin-bottom: 2rem;
+    }
+
+    .tier-label {
+      font-family: Arial, sans-serif;
+      font-size: 0.7rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.75rem;
+    }
+
+    .hotel-card {
+      background: var(--bg3);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 10px;
+      padding: 1.25rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .hotel-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 0.5rem;
+    }
+
+    .hotel-name { font-weight: bold; color: var(--white); font-size: 1.05rem; }
+    .hotel-area { font-size: 0.8rem; color: var(--text-dim); font-family: Arial, sans-serif; }
+    .hotel-price {
+      font-weight: bold;
+      color: var(--gold);
+      font-family: Arial, sans-serif;
+      font-size: 1.1rem;
+      white-space: nowrap;
+    }
+
+    .hotel-pernight {
+      font-size: 0.7rem;
+      color: var(--text-dim);
+      font-family: Arial, sans-serif;
+      text-align: right;
+    }
+
+    .hotel-desc { font-size: 0.88rem; color: var(--text-dim); font-family: Arial, sans-serif; }
+
+    /* Hacks */
+    .hack-list {
+      list-style: none;
+    }
+
+    .hack-item {
+      display: flex;
+      gap: 1rem;
+      padding: 1.1rem;
+      background: var(--bg3);
+      border-radius: 8px;
+      margin-bottom: 0.75rem;
+      border: 1px solid rgba(255,255,255,0.05);
+      transition: border-color 0.2s;
+    }
+
+    .hack-item:hover { border-color: var(--border); }
+
+    .hack-icon {
+      font-size: 1.4rem;
+      flex-shrink: 0;
+      margin-top: 0.1rem;
+    }
+
+    .hack-title { font-weight: bold; color: var(--white); margin-bottom: 0.25rem; font-family: Arial, sans-serif; }
+    .hack-body { font-size: 0.88rem; color: var(--text-dim); font-family: Arial, sans-serif; line-height: 1.5; }
+
+    /* First 48 hours */
+    .itinerary-day {
+      margin-bottom: 2rem;
+    }
+
+    .day-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .day-badge {
+      background: var(--gold);
+      color: #0a0a12;
+      font-family: Arial, sans-serif;
+      font-size: 0.75rem;
+      font-weight: bold;
+      padding: 0.3rem 0.8rem;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .day-title { font-size: 1.1rem; color: var(--white); }
+
+    .timeline {
+      border-left: 2px solid var(--border);
+      padding-left: 1.5rem;
+      margin-left: 0.5rem;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 1.25rem;
+      padding-bottom: 1.25rem;
+    }
+
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -1.6rem;
+      top: 0.35rem;
+      width: 10px;
+      height: 10px;
+      background: var(--gold);
+      border-radius: 50%;
+    }
+
+    .timeline-time {
+      font-family: Arial, sans-serif;
+      font-size: 0.75rem;
+      color: var(--gold);
+      letter-spacing: 1px;
+      margin-bottom: 0.25rem;
+    }
+
+    .timeline-title { font-weight: bold; color: var(--white); margin-bottom: 0.2rem; font-family: Arial, sans-serif; }
+    .timeline-body { font-size: 0.88rem; color: var(--text-dim); font-family: Arial, sans-serif; }
+
+    /* ============================
+       ESIM SPOTLIGHT
+    ============================ */
+    .esim-spotlight {
+      background: linear-gradient(135deg, rgba(212,175,55,0.06) 0%, rgba(212,175,55,0.02) 100%);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      gap: 1.5rem;
+      align-items: flex-start;
+      flex-wrap: wrap;
+    }
+
+    .esim-icon { font-size: 2.5rem; }
+
+    .esim-content { flex: 1; min-width: 220px; }
+
+    .esim-content h3 { margin-bottom: 0.5rem; }
+
+    .esim-content p { font-size: 0.9rem; margin-bottom: 0.75rem; }
+
+    .esim-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: var(--gold);
+      color: #0a0a12;
+      font-family: Arial, sans-serif;
+      font-size: 0.85rem;
+      font-weight: bold;
+      padding: 0.6rem 1.2rem;
+      border-radius: 8px;
+      transition: background 0.2s;
+    }
+
+    .esim-btn:hover { background: var(--gold-light); color: #0a0a12; }
+
+    /* ============================
+       BACK BUTTON
+    ============================ */
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: none;
+      border: 1px solid var(--border);
+      color: var(--text-dim);
+      font-family: Arial, sans-serif;
+      font-size: 0.85rem;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      cursor: pointer;
+      margin: 1.5rem 2rem;
+      transition: color 0.2s, border-color 0.2s;
+    }
+
+    .back-btn:hover {
+      color: var(--gold);
+      border-color: var(--gold-dim);
+    }
+
+    /* ============================
+       SEO CONTENT SECTION
+    ============================ */
+    #about {
+      padding: 5rem 2rem;
+      background: var(--bg);
+    }
+
+    .about-inner {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .about-inner p {
+      font-size: 1rem;
+      line-height: 1.8;
+    }
+
+    /* ============================
+       FAQ SECTION
+    ============================ */
+    #faq {
+      padding: 5rem 2rem;
+      background: var(--bg2);
+    }
+
+    .faq-inner {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .faq-q {
+      width: 100%;
+      background: none;
+      border: none;
+      color: var(--white);
+      font-family: 'Georgia', serif;
+      font-size: 1rem;
+      text-align: left;
+      padding: 1.25rem 0;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .faq-q:hover { color: var(--gold); }
+
+    .faq-icon {
+      color: var(--gold);
+      font-size: 1.2rem;
+      flex-shrink: 0;
+      transition: transform 0.3s;
+    }
+
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+
+    .faq-a {
+      display: none;
+      font-family: Arial, sans-serif;
+      font-size: 0.92rem;
+      color: var(--text-dim);
+      padding-bottom: 1.25rem;
+      line-height: 1.7;
+    }
+
+    .faq-item.open .faq-a { display: block; }
+
+    /* ============================
+       FOOTER
+    ============================ */
+    footer {
+      background: var(--bg);
+      border-top: 1px solid var(--border);
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+
+    .footer-logo {
+      font-size: 1.4rem;
+      color: var(--white);
+      margin-bottom: 0.5rem;
+    }
+
+    .footer-logo span { color: var(--gold); }
+
+    footer p {
+      font-family: Arial, sans-serif;
+      font-size: 0.85rem;
+      color: var(--text-dim);
+      margin: 0;
+    }
+
+    /* ============================
+       RESPONSIVE
+    ============================ */
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+
+      .nav-links.open {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        top: 64px;
+        left: 0; right: 0;
+        background: var(--bg2);
+        border-bottom: 1px solid var(--border);
+        padding: 1.5rem 2rem;
+        gap: 1rem;
+      }
+
+      .transport-option {
+        grid-template-columns: 2.5rem 1fr;
+      }
+
+      .transport-time { display: none; }
+
+      .hero-stats { gap: 2rem; }
+    }
+
+    /* ============================
+       UTILITY
+    ============================ */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .text-center { text-align: center; }
+
+    .divider {
+      height: 1px;
+      background: var(--border);
+      margin: 2rem 0;
+    }
+
+    .alert-box {
+      background: rgba(212,175,55,0.08);
+      border: 1px solid rgba(212,175,55,0.25);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      font-family: Arial, sans-serif;
+      font-size: 0.9rem;
+      color: var(--text);
+      margin-bottom: 1.5rem;
+    }
+
+    .alert-box strong { color: var(--gold); }
+  </style>
+</head>
+<body>
+
+<!-- ============================
+     NAVIGATION
+============================ -->
+<nav id="navbar">
+  <div class="nav-logo">Arrival<span>Asia</span></div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home" onclick="showHome()">Home</a></li>
+    <li><a href="#cities" onclick="showHome()">Destinations</a></li>
+    <li><a href="#faq" onclick="showHome()">FAQ</a></li>
+    <li><a href="#about" onclick="showHome()">About</a></li>
+  </ul>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ============================
+     HOME PAGE
+============================ -->
+<div id="home-page">
+
+  <!-- Hero -->
+  <section id="home">
+    <div class="hero-label">✈ Your Arrival Guide to Asia</div>
+    <h1 class="hero-title">Land in Asia.<br><em>Not in chaos.</em></h1>
+    <p class="hero-sub">
+      SIM cards, airport transfers, trusted hotels & local travel hacks —
+      everything you need for your first 48 hours in Asia's greatest cities.
+    </p>
+    <a href="#cities" class="hero-cta">Choose Your Destination ↓</a>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <span class="num">6</span>
+        <span class="label">Cities</span>
+      </div>
+      <div class="hero-stat">
+        <span class="num">48h</span>
+        <span class="label">Coverage</span>
+      </div>
+      <div class="hero-stat">
+        <span class="num">3</span>
+        <span class="label">Budget Levels</span>
+      </div>
+      <div class="hero-stat">
+        <span class="num">100%</span>
+        <span class="label">Independent</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- City Grid -->
+  <section id="cities">
+    <div class="container">
+      <div class="section-label">Choose your destination</div>
+      <h2 class="section-title">Where are you landing?</h2>
+      <p class="section-sub">
+        Select your arrival city for a complete guide — from the moment you step off the plane.
+      </p>
+
+      <div class="city-grid">
+
+        <div class="city-card city-bangkok" onclick="showCity('bangkok')">
+          <div class="city-thumb">
+            <div class="city-thumb-text">
+              <span class="city-emoji">🇹🇭</span>
+              <div class="city-name-thumb">Bangkok</div>
+              <div class="city-country">Thailand · Suvarnabhumi Airport</div>
+            </div>
+          </div>
+          <div class="city-card-body">
+            <div class="city-tags">
+              <span class="tag">Airport Rail Link</span>
+              <span class="tag">Grab</span>
+              <span class="tag">AIS SIM</span>
+            </div>
+            <button class="city-card-cta">Open Arrival Guide →</button>
+          </div>
+        </div>
+
+        <div class="city-card city-bali" onclick="showCity('bali')">
+          <div class="city-thumb">
+            <div class="city-thumb-text">
+              <span class="city-emoji">🇮🇩</span>
+              <div class="city-name-thumb">Bali</div>
+              <div class="city-country">Indonesia · Ngurah Rai Airport</div>
+            </div>
+          </div>
+          <div class="city-card-body">
+            <div class="city-tags">
+              <span class="tag">Grab / Gojek</span>
+              <span class="tag">Telkomsel</span>
+              <span class="tag">Cash Tips</span>
+            </div>
+            <button class="city-card-cta">Open Arrival Guide →</button>
+          </div>
+        </div>
+
+        <div class="city-card city-kl" onclick="showCity('kl')">
+          <div class="city-thumb">
+            <div class="city-thumb-text">
+              <span class="city-emoji">🇲🇾</span>
+              <div class="city-name-thumb">Kuala Lumpur</div>
+              <div class="city-country">Malaysia · KLIA / KLIA2</div>
+            </div>
+          </div>
+          <div class="city-card-body">
+            <div class="city-tags">
+              <span class="tag">KLIA Ekspres</span>
+              <span class="tag">Grab</span>
+              <span class="tag">Touch 'n Go</span>
+            </div>
+            <button class="city-card-cta">Open Arrival Guide →</button>
+          </div>
+        </div>
+
+        <div class="city-card city-hcmc" onclick="showCity('hcmc')">
+          <div class="city-thumb">
+            <div class="city-thumb-text">
+              <span class="city-emoji">🇻🇳</span>
+              <div class="city-name-thumb">Ho Chi Minh City</div>
+              <div class="city-country">Vietnam · Tan Son Nhat Airport</div>
+            </div>
+          </div>
+          <div class="city-card-body">
+            <div class="city-tags">
+              <span class="tag">Grab</span>
+              <span class="tag">Viettel SIM</span>
+              <span class="tag">Taxi Tips</span>
+            </div>
+            <button class="city-card-cta">Open Arrival Guide →</button>
+          </div>
+        </div>
+
+        <div class="city-card city-sg" onclick="showCity('singapore')">
+          <div class="city-thumb">
+            <div class="city-thumb-text">
+              <span class="city-emoji">🇸🇬</span>
+              <div class="city-name-thumb">Singapore</div>
+              <div class="city-country">Singapore · Changi Airport</div>
+            </div>
+          </div>
+          <div class="city-card-body">
+            <div class="city-tags">
+              <span class="tag">MRT</span>
+              <span class="tag">EZ-Link</span>
+              <span class="tag">Singtel eSIM</span>
+            </div>
+            <button class="city-card-cta">Open Arrival Guide →</button>
+          </div>
+        </div>
+
+        <div class="city-card city-tokyo" onclick="showCity('tokyo')">
+          <div class="city-thumb">
+            <div class="city-thumb-text">
+              <span class="city-emoji">🇯🇵</span>
+              <div class="city-name-thumb">Tokyo</div>
+              <div class="city-country">Japan · Narita / Haneda Airport</div>
+            </div>
+          </div>
+          <div class="city-card-body">
+            <div class="city-tags">
+              <span class="tag">Narita Express</span>
+              <span class="tag">Suica Card</span>
+              <span class="tag">Pocket WiFi</span>
+            </div>
+            <button class="city-card-cta">Open Arrival Guide →</button>
+          </div>
+        </div>
+
+      </div><!-- /city-grid -->
+    </div>
+  </section>
+
+  <!-- About / SEO Section -->
+  <section id="about">
+    <div class="about-inner">
+      <div class="section-label">Why Arrival Asia?</div>
+      <h2 class="section-title" style="margin-bottom:1.5rem;">You've booked the flight.<br>We handle the rest.</h2>
+      <p>
+        Most travel websites tell you what to do in Asia. We tell you what to do the <em>moment you land</em>.
+        That gap between stepping off the plane and finally feeling settled in your hotel room
+        is where most travellers lose hours — and sometimes money — to confusion, scams, and bad decisions.
+      </p>
+      <p>
+        Arrival Asia is built around one question: <strong>"I just landed. What do I do now?"</strong>
+        Whether you're a first-timer at Suvarnabhumi at midnight or a frequent flyer who still isn't sure
+        which SIM card to grab at Changi — this is your guide.
+      </p>
+      <p>
+        We cover the six biggest arrival airports in Asia: Bangkok, Bali, Kuala Lumpur, Ho Chi Minh City,
+        Singapore, and Tokyo. For each city, you'll find the best local SIM card and eSIM options,
+        every airport-to-city transport option with real prices, three hotels at three different budgets,
+        and a curated set of travel hacks that most guides skip entirely.
+      </p>
+      <p>
+        Everything is updated regularly. No ads, no sponsored rankings, no fluff.
+      </p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="faq-inner">
+      <div class="section-label">Common Questions</div>
+      <h2 class="section-title" style="margin-bottom:2.5rem;">Frequently Asked</h2>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Should I get a SIM card at the airport or in the city?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          At the airport is almost always better. Prices are slightly higher, but having data from the
+          moment you arrive means you can use Grab, check maps, and contact your hotel immediately.
+          In Bangkok, Kuala Lumpur, and Singapore, airport SIM counters are reliable and clearly signposted.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Is Grab available at all airports?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          Grab operates in Bangkok, Bali (south area), Kuala Lumpur, Ho Chi Minh City, and Singapore.
+          In Japan (Tokyo), Grab is not available — use the train, official taxis, or a pre-booked transfer.
+          Each city page shows exactly where the Grab pickup point is located.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          What is an eSIM and should I use one?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          An eSIM is a digital SIM card you activate before you fly — no physical card, no waiting at a
+          kiosk. Services like Airalo and Holafly offer eSIMs for all major Asian destinations for around
+          $5–$12. The downside: you can't make local calls with most eSIMs. Perfect if you rely entirely
+          on WhatsApp and internet-based communication.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Is it safe to arrive late at night in Asian airports?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          All six airports on our list are safe at any hour. The key is to book your transport in advance
+          (or use Grab), have data on your phone before you exit arrivals, and know the fixed-price taxi
+          counter location. Changi (Singapore) and Suvarnabhumi (Bangkok) both have 24-hour transport.
+          Avoid touts offering unofficial taxis inside the arrivals hall.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          How much cash do I need when I land?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          Singapore is nearly cashless — you can survive on card. Tokyo is still cash-heavy — bring or
+          withdraw ¥10,000–20,000 immediately. Bangkok, KL, and HCMC are in between. In Bali, cash (IDR)
+          is essential for the first day. Our city guides include specific ATM and exchange tips.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          What's the best area to stay for a first visit?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          Each city guide has a "First 48 Hours" section with neighbourhood recommendations. In general:
+          Sukhumvit (Bangkok), Seminyak (Bali), KLCC or Bukit Bintang (KL), District 1 (HCMC),
+          Marina Bay or Bugis (Singapore), Shinjuku or Asakusa (Tokyo).
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-logo">Arrival<span>Asia</span></div>
+    <p style="margin-top:0.5rem;">Your first 48 hours in Asia, sorted.</p>
+    <p style="margin-top:1.5rem;">© 2026 ArrivalAsia.com · Independent travel guide · No sponsored rankings</p>
+  </footer>
+
+</div><!-- /home-page -->
+
+<!-- ============================
+     CITY DETAIL PAGE
+============================ -->
+<div id="city-detail">
+  <button class="back-btn" onclick="showHome()">← All Destinations</button>
+  <div id="city-detail-inner"></div>
+</div>
+
+
+<!-- ============================
+     CITY DATA & JAVASCRIPT
+============================ -->
+<script>
+// ============================================================
+// CITY DATA
+// ============================================================
+const cities = {
+
+  bangkok: {
+    name: 'Bangkok',
+    country: 'Thailand',
+    airport: 'Suvarnabhumi Airport (BKK)',
+    emoji: '🇹🇭',
+    gradient: 'linear-gradient(135deg, #1a0a2e 0%, #2d1a5e 40%, #c0392b 100%)',
+    tagline: 'The City of Angels — land smart, not lost.',
+
+    sim: {
+      intro: 'Buy your SIM card on arrival at Suvarnabhumi — counters for AIS, DTAC, and TrueMove are in the arrivals hall, past immigration, before you exit. No need to hunt. Tourist SIMs are valid immediately.',
+      esimNote: 'For hassle-free connectivity before you even board, an eSIM like Airalo's Thailand plan (from ~$6 for 3GB) is ideal.',
+      options: [
+        { name: 'AIS Tourist SIM', desc: 'Best coverage nationwide — 30 days unlimited data', price: '300 THB', best: true },
+        { name: 'TrueMove H', desc: 'Good speeds, solid for Bangkok · 8–15 days packages', price: '299 THB', best: false },
+        { name: 'DTAC Tourist SIM', desc: 'Budget option · 7 or 30-day plans available', price: '249 THB', best: false },
+        { name: 'Airalo eSIM', desc: 'Activate before departure · data only · no local calls', price: '$6 USD', best: false },
+      ]
+    },
+
+    transport: {
+      intro: 'Bangkok has Suvarnabhumi Airport (BKK) for most international flights and Don Mueang (DMK) for budget airlines. The guide below covers Suvarnabhumi.',
+      options: [
+        { icon: '🚆', name: 'Airport Rail Link', desc: 'Runs to Phaya Thai station every 10 min · city center in 30–45 min · connects to BTS Skytrain', time: '30–45 min', price: '45 THB', recommended: true },
+        { icon: '📱', name: 'Grab', desc: 'Pickup at Level 4, Gate 3 · fixed-price · safest option to your hotel', time: '30–60 min', price: '350–550 THB', recommended: false },
+        { icon: '🚕', name: 'Public Metered Taxi', desc: 'Take from the official taxi queue on Level 1 · meter + expressway tolls (~70 THB) · never accept touts', time: '30–60 min', price: '350–600 THB', recommended: false },
+        { icon: '🚌', name: 'Public Bus', desc: 'Extremely cheap but slow and complicated for first-timers · not recommended with luggage', time: '90–120 min', price: '30 THB', recommended: false },
+      ]
+    },
+
+    hotels: {
+      budget: [
+        { name: 'Lub d Bangkok Silom', area: 'Silom / BTS Sala Daeng', price: '$22', desc: 'Award-winning hostel with private rooms · great social atmosphere · 2 min walk to BTS · rooftop pool.' },
+        { name: 'NapPark Hostel @ Khaosan', area: 'Khaosan Road', price: '$18', desc: 'Well-run hostel near Khaosan Road · clean dorms and private rooms · excellent for solo travellers.' },
+      ],
+      midrange: [
+        { name: 'Ibis Styles Bangkok Sukhumvit', area: 'Sukhumvit Soi 4', price: '$55', desc: 'Smart hotel 5 min walk from Nana BTS · stylish design · rooftop bar · reliable WiFi.' },
+        { name: 'Citadines Sukhumvit 23', area: 'Sukhumvit Soi 23', price: '$75', desc: 'Aparthotel with kitchen · great for longer stays · quiet soi · close to Asok BTS.' },
+      ],
+      luxury: [
+        { name: 'The Peninsula Bangkok', area: 'Charoennakorn, Riverside', price: '$280', desc: 'Legendary riverside property · three outdoor pools · Michelin-starred dining · free shuttle boat to BTS.' },
+        { name: 'SO/ Bangkok', area: 'Sathorn', price: '$190', desc: 'Design hotel above Lumpini Park · stunning city views · vibrant bar scene · BTS Sala Daeng nearby.' },
+      ]
+    },
+
+    hacks: [
+      { icon: '📶', title: 'Free WiFi at Suvarnabhumi', body: 'Connect to "Airport_Free_Wifi_AIS" — no password needed. Works well enough to book Grab and message your hotel while you collect luggage.' },
+      { icon: '🚗', title: 'Grab Pickup is on Level 4', body: 'After arrivals (Level 2), take the elevator or escalator to Level 4, Gate 3 or 4. Ignore any touts approaching you inside — always walk past them.' },
+      { icon: '🎫', title: 'Get a Rabbit Card for BTS', body: 'Buy a Rabbit Card (BTS Skytrain card) at any BTS station for 100 THB — it saves money per trip and means no queueing for tickets every time.' },
+      { icon: '💱', title: 'Best Exchange Rates in Town', body: 'Superrich Thailand (green or orange) gives the best THB rates. Avoid airport exchange booths if you can wait — or withdraw from Bangkok Bank ATMs (lower fees).' },
+      { icon: '🏪', title: '7-Eleven for Arrival Basics', body: 'There's a 7-Eleven in every block. Buy a SIM top-up, water, snacks, phone charger adaptors, and local SIM cards. Open 24/7.' },
+      { icon: '🌙', title: 'Arriving at Night?', body: 'The Airport Rail Link stops around 00:00. Use Grab or a metered taxi. Don Mueang has fewer 24hr options — book a transfer in advance if arriving late there.' },
+    ],
+
+    first48: [
+      {
+        day: 'Arrival Day',
+        title: 'Land, Connect, Settle',
+        items: [
+          { time: 'On arrival', title: 'Get your SIM', body: 'Head to AIS or TrueMove counter in the arrivals hall. Takes 10 minutes. Done.' },
+          { time: 'Before exiting', title: 'Book your ride', body: 'Open Grab on your new SIM, set pickup to Level 4 Gate 3. Or take the Airport Rail Link to Phaya Thai.' },
+          { time: 'First evening', title: 'Sukhumvit or Silom', body: 'Drop bags, walk to the nearest BTS station. Grab dinner at a street market — Asiatique or Silom Soi 20 are great first nights.' },
+          { time: 'Night 1', title: 'Avoid jet lag walking', body: 'Short walk on Sukhumvit or along the Chao Phraya riverfront. Easy, safe, and gives you your first Bangkok feel.' },
+        ]
+      },
+      {
+        day: 'Day 2',
+        title: 'Bangkok Highlights',
+        items: [
+          { time: 'Morning', title: 'Grand Palace & Wat Pho', body: 'Take the Chao Phraya Express Boat from Sathorn Pier. Grand Palace opens at 8:30. Dress code: covered shoulders and knees.' },
+          { time: 'Afternoon', title: 'Yaowarat (Chinatown)', body: 'A 10-min Grab from the Palace. Best street food in Bangkok — gold shops, noodle stalls, and chaos in the best way.' },
+          { time: 'Evening', title: 'Rooftop Bar', body: 'Vertigo & Moon Bar (Banyan Tree), Octave (Marriott Sukhumvit), or Sky Bar (Lebua) — book in advance for weekends.' },
+        ]
+      }
+    ]
+  },
+
+  // -----------------------------------------------------------
+  bali: {
+    name: 'Bali',
+    country: 'Indonesia',
+    airport: 'Ngurah Rai International Airport (DPS)',
+    emoji: '🇮🇩',
+    gradient: 'linear-gradient(135deg, #0d2818 0%, #1e5631 40%, #e67e22 100%)',
+    tagline: 'The Island of the Gods — arrive with a plan.',
+
+    sim: {
+      intro: 'SIM card counters are in the arrivals hall at Ngurah Rai. Telkomsel has the strongest coverage across the island — essential if you plan to visit Ubud or Amed. Prices are cheap: a 30-day tourist plan costs under $5.',
+      esimNote: 'eSIM works well in Seminyak, Kuta, and Ubud. Coverage can dip in rural areas — if you\'re going off the beaten path, get a physical Telkomsel SIM.',
+      options: [
+        { name: 'Telkomsel (Simpati)', desc: 'Best coverage island-wide · essential for Ubud/Amed trips', price: '~100K IDR', best: true },
+        { name: 'XL Axiata', desc: 'Good speeds in south Bali · cheaper top-up rates', price: '~80K IDR', best: false },
+        { name: 'Indosat Ooredoo', desc: 'Budget option · works fine in tourist areas', price: '~70K IDR', best: false },
+        { name: 'Airalo eSIM', desc: 'Indonesia plan · activate before flying · data only', price: '$5 USD', best: false },
+      ]
+    },
+
+    transport: {
+      intro: 'Ngurah Rai Airport has no rail connection. Your options are official taxis, Grab, Gojek, or pre-booked transfers. Note: Grab and Gojek are not permitted to pick up inside the airport terminal — there\'s a designated zone nearby.',
+      options: [
+        { icon: '📱', name: 'Grab / Gojek', desc: 'Walk ~5 min to the official rideshare zone (signposted) · fixed price · best value by far', time: '15–45 min', price: '60–150K IDR', recommended: true },
+        { icon: '🚕', name: 'Official Airport Taxi', desc: 'Bluebird or Putra Bali only · book at the fixed-price counter inside arrivals · avoid unmarked taxis', time: '15–45 min', price: '150–350K IDR', recommended: false },
+        { icon: '🚐', name: 'Pre-booked Transfer', desc: 'Book through your hotel or Klook in advance · driver waits with your name · peace of mind on arrival', time: '15–60 min', price: '200–400K IDR', recommended: false },
+      ]
+    },
+
+    hotels: {
+      budget: [
+        { name: 'The Dreamsea Surf Resort', area: 'Canggu', price: '$35', desc: 'Surf-focused hostel with private rooms · free breakfast · pool · right by the beach. Perfect first-timer spot.' },
+        { name: 'Pondok Sari Kuta', area: 'Kuta', price: '$22', desc: 'Simple guesthouse steps from Kuta Beach · clean rooms · great for beach first-timers on a budget.' },
+      ],
+      midrange: [
+        { name: 'Tijili Seminyak', area: 'Seminyak', price: '$85', desc: 'Boutique hotel with pool · rooftop terrace · 5 min walk to beach · great for mid-range luxury feel.' },
+        { name: 'Komaneka at Bisma', area: 'Ubud', price: '$140', desc: 'Stunning jungle views · infinity pool over the valley · ideal base for Ubud\'s temples and rice terraces.' },
+      ],
+      luxury: [
+        { name: 'Four Seasons Resort Bali at Sayan', area: 'Ubud', price: '$650', desc: 'One of Asia\'s finest resorts · private villas on the Ayung River · Michelin-level dining.' },
+        { name: 'COMO Uma Canggu', area: 'Canggu', price: '$280', desc: 'Stylish beachfront retreat · excellent spa · surf school · rooftop restaurant.' },
+      ]
+    },
+
+    hacks: [
+      { icon: '💵', title: 'Use Authorized Money Changers Only', body: 'Avoid street-side booths with suspiciously good rates — they are scams. Use PT Central Kuta or Dirgahayu in Kuta/Seminyak. ATMs at airports charge high fees — wait and withdraw in town.' },
+      { icon: '🛵', title: 'Rent a Scooter (Day 2+)', body: 'Bali\'s roads make scooters the fastest and cheapest way to get around. Rent for $5–8/day. Always wear a helmet — checkpoints are common. International licence recommended.' },
+      { icon: '📱', title: 'Grab Pickup Zone is Outside', body: 'Grab and Gojek cannot enter the terminal. Exit the arrivals hall and walk ~300m to the rideshare pickup zone — it\'s clearly marked. Book the ride before you walk.' },
+      { icon: '💧', title: 'Never Drink Tap Water', body: 'Tap water in Bali is not safe to drink. Buy a large refillable bottle and use the many refill stations (Bali H2O) around Seminyak and Canggu — much cheaper and eco-friendly.' },
+      { icon: '🌸', title: 'Respect Ceremony Closures', body: 'Bali has many religious ceremonies year-round. Temples may be closed to tourists, and roads can be blocked during processions. Check the Balinese calendar app for dates.' },
+      { icon: '🕐', title: 'Arriving Late?', body: 'Ngurah Rai operates 24hrs. Pre-book a transfer through your hotel — far easier than navigating rideshare zones at midnight. Most hotels offer a flat-rate airport pickup.' },
+    ],
+
+    first48: [
+      {
+        day: 'Arrival Day',
+        title: 'Land, Connect, Breathe',
+        items: [
+          { time: 'On arrival', title: 'Get Telkomsel SIM', body: 'First thing through arrivals. 30-day plan, unlimited data. You\'ll need it for Grab and Google Maps.' },
+          { time: 'Exit airport', title: 'Rideshare pickup zone', body: 'Walk outside and follow the signs. Open Grab, set pickup, pay roughly 100K IDR to Seminyak.' },
+          { time: 'First evening', title: 'Seminyak sunset', body: 'Head to Seminyak Beach at sunset — Ku de Ta or La Plancha for drinks. Legendary first evenings.' },
+          { time: 'Night 1', title: 'Dinner on Eat Street', body: 'Jalan Petitenget (Seminyak) has excellent restaurants — Sarong, Mama San, and Merah Putih are local institutions.' },
+        ]
+      },
+      {
+        day: 'Day 2',
+        title: 'Into the Real Bali',
+        items: [
+          { time: 'Morning', title: 'Ubud Rice Terraces', body: 'Grab or hire a driver for the day (~300K IDR). Tegallalang Rice Terraces are 90 min from Seminyak. Go early to beat crowds.' },
+          { time: 'Afternoon', title: 'Ubud Monkey Forest', body: 'Sacred Monkey Forest Sanctuary — 50K IDR entry. Remarkable and slightly chaotic. Secure your sunglasses.' },
+          { time: 'Evening', title: 'Kecak Dance at Uluwatu', body: 'One of Bali\'s most spectacular experiences. Book in advance. The sun sets over the Indian Ocean during the performance.' },
+        ]
+      }
+    ]
+  },
+
+  // -----------------------------------------------------------
+  kl: {
+    name: 'Kuala Lumpur',
+    country: 'Malaysia',
+    airport: 'KLIA / KLIA2',
+    emoji: '🇲🇾',
+    gradient: 'linear-gradient(135deg, #1a1a0d 0%, #2d4a1e 40%, #27ae60 100%)',
+    tagline: 'Asia\'s underrated hub — arrive confident.',
+
+    sim: {
+      intro: 'SIM counters are well-organised at both KLIA and KLIA2. Celcom, Maxis, Digi, and U Mobile all have airport counters. Tourist SIMs include 5–15GB data and unlimited local calls — very competitive pricing.',
+      esimNote: 'eSIM works great in KL city. Buy a Malaysia Airalo eSIM before departure for instant connectivity on the KLIA Ekspres.',
+      options: [
+        { name: 'Celcom Tourist SIM', desc: 'Best 4G/5G coverage in Malaysia · 7 or 30-day plans', price: '50 MYR', best: true },
+        { name: 'Maxis Tourist SIM', desc: 'Strong city coverage · includes hotspot tethering', price: '60 MYR', best: false },
+        { name: 'Digi Tourist SIM', desc: 'Budget-friendly · good for KL and Penang trips', price: '40 MYR', best: false },
+        { name: 'Airalo eSIM (Malaysia)', desc: 'Activate before flying · 7-day 3GB plan', price: '$5 USD', best: false },
+      ]
+    },
+
+    transport: {
+      intro: 'Key distinction: KLIA serves full-service airlines; KLIA2 is the budget terminal (AirAsia). Both have the KLIA Ekspres train — fastest way into the city. Check which terminal you\'re arriving at before planning.',
+      options: [
+        { icon: '🚆', name: 'KLIA Ekspres Train', desc: 'Non-stop to KL Sentral in 28 min · runs every 15–20 min · 05:00–01:00 daily · cleanest, fastest option', time: '28 min', price: '55 MYR', recommended: true },
+        { icon: '📱', name: 'Grab', desc: 'Available at both terminals · Grab pickup zones are clearly marked · very reliable in KL', time: '45–75 min', price: '60–120 MYR', recommended: false },
+        { icon: '🚌', name: 'Airport Coach', desc: 'Multiple routes to different parts of KL · slower but comfortable · good if Ekspres prices are steep', time: '75–90 min', price: '12–15 MYR', recommended: false },
+        { icon: '🚕', name: 'Airport Taxi', desc: 'Prepaid taxi counter inside arrivals · fixed prices by zone · no metered taxi risk', time: '45–70 min', price: '70–130 MYR', recommended: false },
+      ]
+    },
+
+    hotels: {
+      budget: [
+        { name: 'Tune Hotel KL City Centre', area: 'Bukit Bintang', price: '$30', desc: 'No-frills but clean and perfectly located near Bukit Bintang MRT · great for budget city trips.' },
+        { name: 'BackHome KL', area: 'Chinatown / Pudu', price: '$20', desc: 'Best hostel in KL · social atmosphere · rooftop · heritage building · walking distance to Petaling Street.' },
+      ],
+      midrange: [
+        { name: 'Aloft Kuala Lumpur Sentral', area: 'KL Sentral', price: '$80', desc: 'Trendy Marriott brand · connected directly to KL Sentral transportation hub · great rooftop pool.' },
+        { name: 'The RuMa Hotel and Residences', area: 'KLCC', price: '$130', desc: 'Boutique luxury feel at mid-range price · walking distance to the Petronas Towers · beautiful pool.' },
+      ],
+      luxury: [
+        { name: 'Mandarin Oriental Kuala Lumpur', area: 'KLCC', price: '$220', desc: 'Iconic KLCC property · Petronas Towers view from the pool · outstanding breakfast · city landmark.' },
+        { name: 'The St. Regis Kuala Lumpur', area: 'Bukit Bintang', price: '$200', desc: 'Palatial rooms · butler service · best spa in KL · world-class dining on site.' },
+      ]
+    },
+
+    hacks: [
+      { icon: '🎫', title: 'Get a Touch \'n Go Card', body: 'Malaysia\'s universal transit card works on the MRT, LRT, monorail, buses, and even highway tolls. Buy one at KL Sentral for 10 MYR + credit. Saves huge time vs buying tickets.' },
+      { icon: '⚠️', title: 'KLIA vs KLIA2 — Don\'t Confuse Them', body: 'They\'re connected but different buildings. KLIA2 (budget terminal) is where AirAsia operates. If your onward flight is on AirAsia, you may need to go to KLIA2 — check your booking carefully.' },
+      { icon: '📶', title: 'Free WiFi at KLIA', body: 'Connect to "KLIAairport" — register with your email. Works reasonably well. Enough to sort your Grab booking and message your hotel before you collect baggage.' },
+      { icon: '💱', title: 'Best Exchange Rates in KL', body: 'Avoid airport counters. In the city, Mohammed Mustafa & Samsuddin (Brickfields) and BeST Money Changer (Bukit Bintang) give the best MYR rates. ATMs at CIMB and Maybank are fee-friendly.' },
+      { icon: '🌮', title: 'Eat in Hawker Centres', body: 'KL has some of Asia\'s best street food. Jalan Alor (Bukit Bintang) is the classic — dozens of open-air stalls open from 6pm. Nasi lemak, char kway teow, and satay for under $5.' },
+      { icon: '🏙️', title: 'Petronas Towers Tickets', body: 'Buy online in advance at petronastwintowers.com.my — walk-up tickets sell out before noon. Morning slots have the best light for photos.' },
+    ],
+
+    first48: [
+      {
+        day: 'Arrival Day',
+        title: 'Land & Orient',
+        items: [
+          { time: 'On arrival', title: 'SIM card at counter', body: 'Celcom counter is in arrivals — tourist SIM in 10 minutes. You\'re online.' },
+          { time: 'Transport', title: 'KLIA Ekspres to KL Sentral', body: '28 minutes, clean, air-conditioned, RM55. Best transport decision you\'ll make today.' },
+          { time: 'Afternoon', title: 'Check into Bukit Bintang', body: 'Central neighbourhood, connected to everything. Drop bags, shower, explore on foot.' },
+          { time: 'Evening', title: 'Jalan Alor Night Market', body: '5-minute walk from most Bukit Bintang hotels. Eat everything. Budget RM30 for a full dinner.' },
+        ]
+      },
+      {
+        day: 'Day 2',
+        title: 'KL Highlights',
+        items: [
+          { time: 'Morning', title: 'Petronas Towers', body: 'Pre-booked tickets — arrive early. Skybridge (Level 41) and observation deck (Level 86). Views are extraordinary.' },
+          { time: 'Afternoon', title: 'Batu Caves', body: '30-min train from KL Sentral (Komuter to Batu Caves). 272 steps up to the Hindu cave temple. Free entry.' },
+          { time: 'Evening', title: 'Chinatown (Petaling Street)', body: 'Grab or MRT. Vibrant night market, cheap goods, and old coffeeshops. Sri Mahamariamman Temple nearby.' },
+        ]
+      }
+    ]
+  },
+
+  // -----------------------------------------------------------
+  hcmc: {
+    name: 'Ho Chi Minh City',
+    country: 'Vietnam',
+    airport: 'Tan Son Nhat Airport (SGN)',
+    emoji: '🇻🇳',
+    gradient: 'linear-gradient(135deg, #2d1a0d 0%, #7d3c0d 40%, #e74c3c 100%)',
+    tagline: 'Saigon\'s energy hits you on day one — be ready.',
+
+    sim: {
+      intro: 'SIM counters for Viettel, Vinaphone, and Mobifone are located in the arrivals hall. Viettel has the best coverage. Tourist SIMs cost around 100,000–200,000 VND and include 4–10GB data. Staff usually speak enough English to help.',
+      esimNote: 'eSIM is convenient for Vietnam. Airalo\'s Vietnam plan starts around $4 and includes 3GB. Perfect if you just need Grab and maps.',
+      options: [
+        { name: 'Viettel Tourist SIM', desc: 'Best nationwide coverage · essential for trips to Mekong Delta', price: '150,000 VND', best: true },
+        { name: 'Vinaphone', desc: 'Strong HCMC city coverage · good for longer visits', price: '200,000 VND', best: false },
+        { name: 'Mobifone', desc: 'Budget option · fine for city use', price: '100,000 VND', best: false },
+        { name: 'Airalo eSIM (Vietnam)', desc: '3GB data plan · activate before landing', price: '$4 USD', best: false },
+      ]
+    },
+
+    transport: {
+      intro: 'Tan Son Nhat Airport is 7km from District 1 (city center) but traffic can be brutal. Grab is by far the most reliable and fair-priced option. Avoid unmarked taxis completely — HCMC has an active taxi scam scene.',
+      options: [
+        { icon: '📱', name: 'Grab', desc: 'Book from the arrivals hall · no fare negotiation needed · safest option · Grab GoCar or GrabTaxi', time: '20–45 min', price: '80–150K VND', recommended: true },
+        { icon: '🚕', name: 'Vinasun / Mai Linh Taxi', desc: 'Only these two brands are trustworthy · use meter · never accept a fixed "deal" from touts', time: '20–45 min', price: '100–180K VND', recommended: false },
+        { icon: '🚌', name: 'Bus 109', desc: 'From terminal to Ben Thanh Market · cheap but slow · limited luggage space · not for first visits', time: '45–70 min', price: '20,000 VND', recommended: false },
+      ]
+    },
+
+    hotels: {
+      budget: [
+        { name: 'The Common Room Project', area: 'District 1 / Bui Vien', price: '$18', desc: 'Best hostel on backpacker street · rooftop bar · social vibe · private rooms available.' },
+        { name: 'Saigon Youth Hostel', area: 'District 1', price: '$15', desc: 'Central, clean, good WiFi · great for solo travellers · near War Remnants Museum.' },
+      ],
+      midrange: [
+        { name: 'Liberty Central Saigon Citypoint', area: 'District 1', price: '$65', desc: 'Great rooftop pool · central location · solid breakfast · ideal base for HCMC first-timers.' },
+        { name: 'Hotel des Arts Saigon', area: 'District 3', price: '$100', desc: 'Art-themed boutique hotel · gorgeous rooftop restaurant · quieter than District 1 · stylish rooms.' },
+      ],
+      luxury: [
+        { name: 'Park Hyatt Saigon', area: 'District 1 / Opera House', price: '$250', desc: 'Iconic colonial-style luxury · stunning Opera House views · rooftop pool · best address in the city.' },
+        { name: 'InterContinental Saigon', area: 'District 1', price: '$200', desc: 'Waterfront property · riverside views · excellent spa · walking distance to everything in District 1.' },
+      ]
+    },
+
+    hacks: [
+      { icon: '⚠️', title: 'Taxi Scam Alert — Read This First', body: 'HCMC has the most aggressive taxi scams of all cities on this list. Only use Grab or call Vinasun (1088) / Mai Linh (1055). Any taxi approaching you inside the terminal is almost certainly a scam. Walk confidently past.' },
+      { icon: '💵', title: 'VND Cash is Essential', body: 'Keep 200,000–500,000 VND in small bills at all times. Many street food stalls and small cafés are cash only. Withdraw from Vietcombank or BIDV ATMs — lowest fees for international cards.' },
+      { icon: '🛵', title: 'Xe Om (Motorbike Taxi)', body: 'Book via Grab (GrabBike) rather than hailing random xe om drivers. Faster than taxis in traffic. GrabBike is price-fixed and tracked. Wear the helmet they provide.' },
+      { icon: '📶', title: 'Free WiFi at Tan Son Nhat', body: 'Connect to "TSN_Free_Wifi" — airport free WiFi. Good enough to book your first Grab before you even exit arrivals. Register with your email.' },
+      { icon: '🌆', title: 'Stay in District 1 First', body: 'District 1 is the tourist heartland — walkable, safe, packed with food and sights. Bui Vien Street (backpacker) and Dong Khoi Street (upscale) are both here. Base yourself here for the first two nights.' },
+      { icon: '🌙', title: 'Night Arrival Tip', body: 'Tan Son Nhat is operational 24hrs. Grab works at all hours. Avoid the taxi situation entirely — just pre-book Grab while still in the arrivals hall with airport WiFi.' },
+    ],
+
+    first48: [
+      {
+        day: 'Arrival Day',
+        title: 'Saigon First Impressions',
+        items: [
+          { time: 'On arrival', title: 'Get Viettel SIM', body: 'Counter in arrivals hall. Cheap, fast, done. Then immediately book your Grab on arrivals WiFi.' },
+          { time: 'Transport', title: 'Grab to District 1', body: 'GrabCar from the app. Fixed price, air-conditioned, tracked. Standard journey 20-40 min.' },
+          { time: 'First evening', title: 'Bui Vien Street', body: 'The famous backpacker street — one block of absolute chaos. Cheap beer (20,000 VND), street food, live music. Good for orientation.' },
+          { time: 'Night 1', title: 'Pho for breakfast', body: 'Pho Hoa Pasteur — open from 6am, legendary bowl of pho for 50,000 VND. Perfect if jet lag wakes you early.' },
+        ]
+      },
+      {
+        day: 'Day 2',
+        title: 'Saigon Essentials',
+        items: [
+          { time: 'Morning', title: 'War Remnants Museum', body: 'Deeply powerful museum about the Vietnam War. Allow 2–3 hours. 40,000 VND entry. Walking distance from District 1 hotels.' },
+          { time: 'Afternoon', title: 'Ben Thanh Market', body: 'Bargain, browse, eat. Surrounding streets have good local lunch spots — try bún bò Huế or bánh mì.' },
+          { time: 'Evening', title: 'Saigon Skydeck', body: 'Bitexco Financial Tower (49th floor) for sunset city views. Or cruise the Saigon River at dusk — Grab a boat tour from the port near District 1.' },
+        ]
+      }
+    ]
+  },
+
+  // -----------------------------------------------------------
+  singapore: {
+    name: 'Singapore',
+    country: 'Singapore',
+    airport: 'Changi Airport (SIN)',
+    emoji: '🇸🇬',
+    gradient: 'linear-gradient(135deg, #0d1a2d 0%, #1a3a5c 40%, #2980b9 100%)',
+    tagline: 'The world\'s best airport — and the city matches it.',
+
+    sim: {
+      intro: 'Changi Airport has SIM card counters from Singtel, StarHub, and M1 in arrivals (Terminals 1, 2, 3 & 4). Tourist SIMs start at SGD 15 for 7 days with data. Singapore also has the most reliable eSIM support of all our listed cities.',
+      esimNote: 'Singapore is eSIM-friendly. Airalo or Holafly plans from $8 give you solid data. Perfect if you don\'t need local calls.',
+      options: [
+        { name: 'Singtel Tourist SIM', desc: 'Best 5G coverage · 7-day or 30-day unlimited data options', price: 'SGD 15–30', best: true },
+        { name: 'StarHub Tourist SIM', desc: 'Strong coverage · includes unlimited local calls · good value', price: 'SGD 18', best: false },
+        { name: 'M1 Tourist SIM', desc: 'Competitive data packages · 5G ready', price: 'SGD 15', best: false },
+        { name: 'Airalo eSIM (Singapore)', desc: '5GB data · activate before landing · no local calls', price: '$8 USD', best: false },
+      ]
+    },
+
+    transport: {
+      intro: 'Changi Airport is arguably the world\'s best connected. The MRT (Mass Rapid Transit) is the fastest, cheapest, and most reliable way into the city. Singapore is the only city on this list where public transport genuinely rivals anything else for speed and convenience.',
+      options: [
+        { icon: '🚇', name: 'MRT (East-West Line)', desc: 'Direct to City Hall, Raffles Place, Outram · runs from 05:30–midnight · buy EZ-Link card at the station', time: '30–35 min', price: 'SGD 1.90–2.50', recommended: true },
+        { icon: '🚌', name: 'Public Bus (36 / 858)', desc: 'Slower but cheap · runs overnight · bus 36 goes to Orchard Road', time: '50–70 min', price: 'SGD 1.50–2.20', recommended: false },
+        { icon: '📱', name: 'Grab', desc: 'Works from all terminals · set pickup in the app · typically 20–40% more than MRT', time: '25–50 min', price: 'SGD 18–35', recommended: false },
+        { icon: '🚕', name: 'Metered Taxi', desc: 'Taxi queues at all terminals · fixed surcharges apply (airport fee, peak hours) · reliable but pricier', time: '25–45 min', price: 'SGD 20–40', recommended: false },
+      ]
+    },
+
+    hotels: {
+      budget: [
+        { name: 'The Bohemian Hostel', area: 'Chinatown', price: 'SGD 40', desc: 'Design-forward hostel near Chinatown MRT · private rooms and dorms · great social area.' },
+        { name: 'Dream Lodge Singapore', area: 'Little India', price: 'SGD 35', desc: 'Award-winning hostel · female-only dorm option · top reviews for cleanliness and atmosphere.' },
+      ],
+      midrange: [
+        { name: 'Park Hotel Farrer Park', area: 'Little India / Farrer Park', price: 'SGD 160', desc: 'Modern rooms, rooftop pool · MRT access · breakfast included · excellent value for Singapore.' },
+        { name: 'Naumi Hotel', area: 'City Hall area', price: 'SGD 200', desc: 'Boutique hotel · rooftop infinity pool with Marina Bay view · superb service · walking to the Esplanade.' },
+      ],
+      luxury: [
+        { name: 'Marina Bay Sands', area: 'Marina Bay', price: 'SGD 500', desc: 'The Singapore icon. Rooftop infinity pool on the 57th floor · three towers · casino · two Michelin restaurants.' },
+        { name: 'Raffles Singapore', area: 'City Hall', price: 'SGD 700', desc: 'Colonial legend. Where the Singapore Sling was invented. All-suite hotel · famous bar · white-gloved service.' },
+      ]
+    },
+
+    hacks: [
+      { icon: '🎫', title: 'Get an EZ-Link Card Immediately', body: 'Buy an EZ-Link card at any MRT station for SGD 12 (includes SGD 7 credit). Works on MRT, LRT, buses, and even some taxis. Tap in, tap out. No ticket queueing. Essential.' },
+      { icon: '📶', title: 'Free WiFi Everywhere', body: 'Singapore has one of the world\'s best free WiFi networks — Wireless@SG. Works on MRT platforms, malls, hawker centres, and libraries. Changi itself has excellent free WiFi with no registration.' },
+      { icon: '🍜', title: 'Eat at Hawker Centres', body: 'Singapore\'s hawker centres are Michelin-mentioned and extraordinarily cheap. Tian Tian Chicken Rice (Maxwell Food Centre), Lau Pa Sat, and Newton Food Centre are the best first visits. Full meal from SGD 4–8.' },
+      { icon: '📋', title: 'Singapore Has Rules — Know Them', body: 'No eating or drinking on the MRT (SGD 500 fine). No chewing gum to dispose of in public. Jaywalking is enforced. Durian is banned from most hotels and public transport. None of this is hard to follow.' },
+      { icon: '🌿', title: 'Gardens by the Bay is Free', body: 'The outdoor Supertree Grove and OCBC Skyway are free to walk through at night. The light show at 7:45pm and 8:45pm is free. The Flower and Cloud Forest domes cost SGD 28 but are extraordinary.' },
+      { icon: '✈️', title: 'Changi is Worth Extra Time', body: 'Changi has a waterfall, a slide, a cinema, and a butterfly garden. If you have a connection or arrive early, it\'s genuinely worth exploring. Jewel Changi (the dome) is 5 min walk from T1.' },
+    ],
+
+    first48: [
+      {
+        day: 'Arrival Day',
+        title: 'Arrive in Style',
+        items: [
+          { time: 'On arrival', title: 'Grab SIM or activate eSIM', body: 'Singtel counter in arrivals — 10 mins. Or use your pre-activated eSIM. You\'re online before you leave the terminal.' },
+          { time: 'Transport', title: 'MRT to City Hall or Outram', body: 'Buy EZ-Link card at the MRT station in Changi (follow signs to Airport/Expo). SGD 2.50 to the city.' },
+          { time: 'First evening', title: 'Marina Bay at sunset', body: 'Walk the Helix Bridge, view the skyline from the Esplanade. Free light show at 7:45pm. Perfect arrival evening.' },
+          { time: 'Night 1', title: 'Hawker Centre dinner', body: 'Lau Pa Sat in the CBD or Maxwell Food Centre in Chinatown. SGD 6 for one of the best meals of your trip.' },
+        ]
+      },
+      {
+        day: 'Day 2',
+        title: 'Singapore Essentials',
+        items: [
+          { time: 'Morning', title: 'Gardens by the Bay', body: 'Supertree Grove outdoor area is free. Cloud Forest dome (SGD 28) is unmissable. Book dome tickets online.' },
+          { time: 'Afternoon', title: 'Chinatown & Little India', body: 'Both are 1-2 MRT stops from each other. Sri Mariamman Temple (free), Buddha Tooth Relic Temple (free), hawker lunch under SGD 10.' },
+          { time: 'Evening', title: 'Marina Bay Sands Rooftop', body: 'You don\'t need a hotel room to access the rooftop bar (CE LA VI Skybar). Go for drinks — the infinity pool view is what Instagram was built for.' },
+        ]
+      }
+    ]
+  },
+
+  // -----------------------------------------------------------
+  tokyo: {
+    name: 'Tokyo',
+    country: 'Japan',
+    airport: 'Narita (NRT) / Haneda (HND)',
+    emoji: '🇯🇵',
+    gradient: 'linear-gradient(135deg, #1a0d1a 0%, #4a1a4a 40%, #e91e8c 100%)',
+    tagline: 'The most organised city on earth — once you know the system.',
+
+    sim: {
+      intro: 'Japan uses a unique system — tourist SIMs are data-only in most cases (no calls), as local number registration has strict requirements. Data SIMs from IIJmio, b-mobile, or Japan Travel SIM are excellent and available at airport vending machines or counters. Pocket WiFi (a personal hotspot device) is also popular and can be shared with travel companions.',
+      esimNote: 'Japan eSIM has improved massively. Airalo\'s Japan plan or the official NTT Docomo tourist eSIM both offer solid 5G data. Recommend for tech-comfortable travellers.',
+      options: [
+        { name: 'IIJmio Data SIM', desc: 'Best value data-only SIM · pick up at Narita/Haneda vending machines', price: '¥3,000–5,000', best: true },
+        { name: 'Japan Travel SIM (NTT)', desc: 'From NTT Docomo · 3 or 7-day plans · widely available at airports', price: '¥2,200+', best: false },
+        { name: 'Pocket WiFi (Rental)', desc: 'Rent a hotspot device · share with friends · return at airport', price: '¥500–800/day', best: false },
+        { name: 'Airalo eSIM (Japan)', desc: '3GB/7 days plan · 5G capable · activate before departure', price: '$9 USD', best: false },
+      ]
+    },
+
+    transport: {
+      intro: 'Narita Airport is 60km from central Tokyo — it\'s a significant journey. Haneda is much closer (15–20km) and often a better arrival airport if you have the choice. Plan your route before you land.',
+      options: [
+        { icon: '🚆', name: 'Narita Express (N\'EX)', desc: 'JR Narita Express directly to Shinjuku, Shibuya, and other major hubs · reserved seating · luggage racks', time: '60–90 min', price: '¥3,070–4,070', recommended: true },
+        { icon: '🚌', name: 'Airport Limousine Bus', desc: 'Direct to most major hotels and districts · comfortable · but slower in traffic', time: '90–120 min', price: '¥3,200', recommended: false },
+        { icon: '🚃', name: 'Keikyu Line (Haneda)', desc: 'If arriving at Haneda · direct to Shinagawa or Asakusa · fastest option for Haneda arrivals', time: '20–35 min', price: '¥650–1,000', recommended: true },
+        { icon: '🚕', name: 'Taxi', desc: 'From Narita, taxi is impractical — ¥25,000–35,000. From Haneda, taxis are reasonable for central areas (¥5,000–8,000). Always use metered taxis — Japan has no tipping and no scams.', time: '30–90 min', price: '¥5,000–35,000', recommended: false },
+      ]
+    },
+
+    hotels: {
+      budget: [
+        { name: 'Khaosan Tokyo Ninja', area: 'Asakusa', price: '¥3,200 / ~$22', desc: 'Fantastic hostel in historic Asakusa · Japanese-themed dorms and private rooms · roof terrace · near Senso-ji.' },
+        { name: 'Dormy Inn Asakusa', area: 'Asakusa', price: '¥8,000 / ~$55', desc: 'Japanese business hotel with natural hot spring bath (onsen) on the top floor · excellent for solo travellers.' },
+      ],
+      midrange: [
+        { name: 'Via Inn Shinjuku', area: 'Shinjuku', price: '¥12,000 / ~$80', desc: 'Clean, reliable mid-range business hotel · steps from Shinjuku station · great for first-timers.' },
+        { name: 'Hotel Gracery Shinjuku', area: 'Kabukicho, Shinjuku', price: '¥18,000 / ~$120', desc: 'Famous Godzilla head on the roof terrace · ideal Shinjuku location · comfortable rooms.' },
+      ],
+      luxury: [
+        { name: 'Park Hyatt Tokyo', area: 'Shinjuku', price: '¥75,000 / ~$500', desc: 'Setting of Lost in Translation. Floors 41–52 of a skyscraper · The Peak Bar views · legendary Pool Bar.' },
+        { name: 'The Prince Gallery Tokyo Kioicho', area: 'Chiyoda', price: '¥60,000 / ~$400', desc: 'Luxury Marriott property · panoramic Tokyo views · minutes from the Imperial Palace gardens.' },
+      ]
+    },
+
+    hacks: [
+      { icon: '🎫', title: 'Get a Suica or Pasmo Card', body: 'Japan\'s IC card is the most important travel item you\'ll carry. Works on all JR trains, Tokyo Metro, buses, and — crucially — convenience stores and vending machines. Load at any station machine. International cards now supported at some machines.' },
+      { icon: '💴', title: 'Japan is Still Cash-Heavy', body: 'Many restaurants, temples, and small shops are cash-only. Withdraw ¥20,000 at the airport 7-Eleven ATM (lowest fees for international cards). Always carry cash.' },
+      { icon: '🗺️', title: 'Google Maps is Your Best Friend', body: 'Japan\'s transit system is complex but perfectly punctual. Google Maps gives exact train times (including the minute). Follow it religiously — trains in Japan depart on time, every time.' },
+      { icon: '🏪', title: 'Convenience Stores are Remarkable', body: 'Japan\'s 7-Eleven, Lawson, and FamilyMart sell hot meals, fresh sushi, and onigiri that shame most restaurants worldwide. Open 24/7, everywhere. Budget ¥500–800 for a genuinely good meal.' },
+      { icon: '🚰', title: 'Tap Water is Safe to Drink', body: 'Tokyo\'s tap water is perfectly clean and safe. Refill your bottle at hotel rooms or public taps. No need to buy bottled water — saves money and plastic.' },
+      { icon: '🌸', title: 'Know Quiet Car Rules', body: 'On trains: phone calls are prohibited in carriages (use the between-car areas). Keep voices low. Priority seats for elderly and pregnant passengers. These aren\'t suggestions — they\'re social rules taken seriously.' },
+    ],
+
+    first48: [
+      {
+        day: 'Arrival Day',
+        title: 'Japan, Day One',
+        items: [
+          { time: 'On arrival', title: 'Pick up SIM and Suica', body: 'Get your data SIM from the airport vending machine (IIJmio). Then buy a Suica card at any JR ticket machine. You\'re transport-ready.' },
+          { time: 'Transport', title: 'Narita Express to Shinjuku', body: 'Buy N\'EX ticket at JR ticket counter. Reserved seat, direct to Shinjuku in 90 min. No rushing, just arrive.' },
+          { time: 'First evening', title: 'Shinjuku Exploration', body: 'Drop bags, walk out of the east exit. Kabukicho neon lights, Omoide Yokocho (Memory Lane) tiny ramen bars. Overwhelming in the best possible way.' },
+          { time: 'Night 1', title: 'Ramen at a standing bar', body: 'Ichiran or Fuunji for a first Tokyo ramen. Vending machine ordering — solo seats — just pure bowl perfection.' },
+        ]
+      },
+      {
+        day: 'Day 2',
+        title: 'Tokyo Classics',
+        items: [
+          { time: 'Morning', title: 'Senso-ji Temple, Asakusa', body: 'Oldest temple in Tokyo. Take Metro to Asakusa station. Go early (before 9am) for fewer crowds. Nakamise shopping street for snacks.' },
+          { time: 'Afternoon', title: 'Shibuya Crossing', body: 'Take Metro to Shibuya. See the world\'s busiest pedestrian crossing from street level or from the rooftop Mag\'s Park above Scramble Square for the iconic overhead view.' },
+          { time: 'Evening', title: 'Shinjuku Gyoen or Harajuku', body: 'Shinjuku Gyoen (¥500) is the most beautiful park in Japan. Or Takeshita Street in Harajuku for fashion chaos. End the evening at a rooftop bar — Park Hyatt\'s Peak Bar has Tokyo\'s best city view.' },
+        ]
+      }
+    ]
+  }
+
+}; // end cities
+
+// ============================================================
+// NAVIGATION & PAGE LOGIC
+// ============================================================
+function toggleMenu() {
+  document.getElementById('navLinks').classList.toggle('open');
+}
+
+function showHome() {
+  document.getElementById('home-page').style.display = 'block';
+  document.getElementById('city-detail').style.display = 'none';
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  document.getElementById('navLinks').classList.remove('open');
+}
+
+function showCity(cityKey) {
+  const city = cities[cityKey];
+  if (!city) return;
+
+  document.getElementById('home-page').style.display = 'none';
+  document.getElementById('city-detail').style.display = 'block';
+  window.scrollTo({ top: 0, behavior: 'instant' });
+
+  document.getElementById('city-detail-inner').innerHTML = buildCityPage(city);
+  activateTab('sim');
+  document.getElementById('navLinks').classList.remove('open');
+}
+
+function activateTab(tabId) {
+  document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  const btn = document.querySelector(`.tab-btn[data-tab="${tabId}"]`);
+  const panel = document.getElementById(`tab-${tabId}`);
+  if (btn) btn.classList.add('active');
+  if (panel) panel.classList.add('active');
+}
+
+function toggleFaq(btn) {
+  const item = btn.closest('.faq-item');
+  item.classList.toggle('open');
+}
+
+// ============================================================
+// BUILD CITY PAGE HTML
+// ============================================================
+function buildCityPage(city) {
+  return `
+    <div class="city-hero city-${city.name.toLowerCase().replace(/ /g,'-')}"
+         style="background: ${city.gradient};">
+      <div class="city-hero-content">
+        <div style="font-size:2.5rem; margin-bottom:0.5rem;">${city.emoji}</div>
+        <h1>${city.name}</h1>
+        <p>${city.airport}</p>
+        <p style="color:var(--gold); margin-top:0.25rem; font-style:italic;">${city.tagline}</p>
+      </div>
+    </div>
+
+    <div class="city-detail-nav">
+      <button class="tab-btn active" data-tab="sim" onclick="activateTab('sim')">📱 SIM & Data</button>
+      <button class="tab-btn" data-tab="transport" onclick="activateTab('transport')">🚖 Getting to the City</button>
+      <button class="tab-btn" data-tab="hotels" onclick="activateTab('hotels')">🏨 Hotels</button>
+      <button class="tab-btn" data-tab="hacks" onclick="activateTab('hacks')">💡 Travel Hacks</button>
+      <button class="tab-btn" data-tab="first48" onclick="activateTab('first48')">📍 First 48 Hours</button>
+    </div>
+
+    <div class="city-content">
+
+      <!-- SIM TAB -->
+      <div class="tab-panel active" id="tab-sim">
+        <h2 style="margin-bottom:0.5rem;">SIM Cards & Mobile Data</h2>
+        <p style="margin-bottom:1.5rem;">${city.sim.intro}</p>
+
+        <div class="esim-spotlight">
+          <div class="esim-icon">📲</div>
+          <div class="esim-content">
+            <h3>eSIM Option</h3>
+            <p>${city.sim.esimNote}</p>
+            <a href="https://www.airalo.com" target="_blank" class="esim-btn">Browse eSIMs on Airalo ↗</a>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <h3><span class="icon">📶</span> Available SIM Cards</h3>
+          ${city.sim.options.map(opt => `
+            <div class="sim-option">
+              <div>
+                <div class="sim-name">${opt.name}${opt.best ? '<span class="best-badge">RECOMMENDED</span>' : ''}</div>
+                <div class="sim-desc">${opt.desc}</div>
+              </div>
+              <div class="sim-price">${opt.price}</div>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+
+      <!-- TRANSPORT TAB -->
+      <div class="tab-panel" id="tab-transport">
+        <h2 style="margin-bottom:0.5rem;">Getting from the Airport to the City</h2>
+        <p style="margin-bottom:1.5rem;">${city.transport.intro}</p>
+        ${city.transport.options.map(opt => `
+          <div class="transport-option" style="${opt.recommended ? 'border-color: var(--border); background: rgba(212,175,55,0.05);' : ''}">
+            <div class="transport-icon">${opt.icon}</div>
+            <div>
+              <div class="transport-name">${opt.name}${opt.recommended ? '<span class="best-badge">RECOMMENDED</span>' : ''}</div>
+              <div class="transport-desc">${opt.desc}</div>
+            </div>
+            <div class="transport-time">
+              <div class="transport-price">${opt.price}</div>
+              <div>${opt.time}</div>
+            </div>
+          </div>
+        `).join('')}
+      </div>
+
+      <!-- HOTELS TAB -->
+      <div class="tab-panel" id="tab-hotels">
+        <h2 style="margin-bottom:0.5rem;">Where to Stay</h2>
+        <p style="margin-bottom:2rem;">Three budget levels, all independently recommended. No sponsored placements.</p>
+
+        <div class="hotel-tier">
+          <div class="tier-label">Budget — Under $40/night</div>
+          ${city.hotels.budget.map(h => `
+            <div class="hotel-card">
+              <div class="hotel-header">
+                <div>
+                  <div class="hotel-name">${h.name}</div>
+                  <div class="hotel-area">📍 ${h.area}</div>
+                </div>
+                <div>
+                  <div class="hotel-price">${h.price}</div>
+                  <div class="hotel-pernight">per night</div>
+                </div>
+              </div>
+              <div class="hotel-desc">${h.desc}</div>
+            </div>
+          `).join('')}
+        </div>
+
+        <div class="hotel-tier">
+          <div class="tier-label">Mid-Range — $60–$150/night</div>
+          ${city.hotels.midrange.map(h => `
+            <div class="hotel-card">
+              <div class="hotel-header">
+                <div>
+                  <div class="hotel-name">${h.name}</div>
+                  <div class="hotel-area">📍 ${h.area}</div>
+                </div>
+                <div>
+                  <div class="hotel-price">${h.price}</div>
+                  <div class="hotel-pernight">per night</div>
+                </div>
+              </div>
+              <div class="hotel-desc">${h.desc}</div>
+            </div>
+          `).join('')}
+        </div>
+
+        <div class="hotel-tier">
+          <div class="tier-label">Luxury — $200+/night</div>
+          ${city.hotels.luxury.map(h => `
+            <div class="hotel-card">
+              <div class="hotel-header">
+                <div>
+                  <div class="hotel-name">${h.name}</div>
+                  <div class="hotel-area">📍 ${h.area}</div>
+                </div>
+                <div>
+                  <div class="hotel-price">${h.price}</div>
+                  <div class="hotel-pernight">per night</div>
+                </div>
+              </div>
+              <div class="hotel-desc">${h.desc}</div>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+
+      <!-- HACKS TAB -->
+      <div class="tab-panel" id="tab-hacks">
+        <h2 style="margin-bottom:0.5rem;">Travel Hacks</h2>
+        <p style="margin-bottom:1.5rem;">The stuff most travel guides skip — save this before you land.</p>
+        <ul class="hack-list">
+          ${city.hacks.map(hack => `
+            <li class="hack-item">
+              <div class="hack-icon">${hack.icon}</div>
+              <div>
+                <div class="hack-title">${hack.title}</div>
+                <div class="hack-body">${hack.body}</div>
+              </div>
+            </li>
+          `).join('')}
+        </ul>
+      </div>
+
+      <!-- FIRST 48 TAB -->
+      <div class="tab-panel" id="tab-first48">
+        <h2 style="margin-bottom:0.5rem;">Your First 48 Hours</h2>
+        <p style="margin-bottom:2rem;">A practical two-day plan — from stepping off the plane to settling in like a local.</p>
+
+        ${city.first48.map(dayData => `
+          <div class="itinerary-day">
+            <div class="day-header">
+              <span class="day-badge">${dayData.day}</span>
+              <span class="day-title">${dayData.title}</span>
+            </div>
+            <div class="timeline">
+              ${dayData.items.map(item => `
+                <div class="timeline-item">
+                  <div class="timeline-time">${item.time}</div>
+                  <div class="timeline-title">${item.title}</div>
+                  <div class="timeline-body">${item.body}</div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `).join('')}
+      </div>
+
+    </div><!-- /city-content -->
+  `;
+}
+
+// On initial page load
+window.addEventListener('DOMContentLoaded', function() {
+  // Check URL hash for direct city links
+  const hash = window.location.hash;
+  const cityMatch = hash.match(/#city-(\w+)/);
+  if (cityMatch && cities[cityMatch[1]]) {
+    showCity(cityMatch[1]);
+  }
+});
+</script>
+
+</body>
+</html>

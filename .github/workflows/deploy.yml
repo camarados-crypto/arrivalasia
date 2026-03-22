@@ -1,0 +1,26 @@
+name: Deploy to SiteGround
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    name: Upload to SiteGround via SCP
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Deploy files to SiteGround
+        uses: appleboy/scp-action@v0.1.7
+        with:
+          host: ssh.arrivalasia.com
+          username: u2791-kjrkclqgdcnm
+          key: ${{ secrets.SSH_PRIVATE_KEY }}
+          port: 18765
+          source: "index.html"
+          target: /home/u2791-kjrkclqgdcnm/public_html/
+          overwrite: true
