@@ -22,5 +22,5 @@ jobs:
           key: ${{ secrets.SSH_PRIVATE_KEY }}
           port: 18765
           source: "index.html"
-          target: /home/u2791-kjrkclqgdcnm/public_html/
+          target: /home/u2791-kjrkclqgdcnm/arrivalasia.com/public_html/
           overwrite: true

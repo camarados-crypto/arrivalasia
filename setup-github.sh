@@ -11,16 +11,10 @@ if [ ! -f "index.html" ]; then
   exit 1
 fi
 
-rm -rf .git
-
-git init
 git add .
-git commit -m "Initial commit — ArrivalAsia website"
-git branch -M main
-git remote add origin https://github.com/camarados-crypto/arrivalasia.git
-git push -u origin main
+git commit -m "Update ArrivalAsia website"
+git push
 
 echo ""
-echo "✅ Klaar! Je website staat nu op GitHub."
-echo "🚀 GitHub Actions deployt nu automatisch naar arrivalasia.com"
+echo "✅ Klaar! Wijzigingen staan live op arrivalasia.com"
 echo ""
